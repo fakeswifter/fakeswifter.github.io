@@ -1,11 +1,10 @@
 ---
-layout: page
+layout: project
 title: OneDiary
 description: make your day.
 importance: 2
-related_publications: false
+permalink: /projects/one-diary/
+repository_url: https://github.com/fakeswifter/OneDiary
 ---
 
 OneDiary 是我在 GitHub 上的公开项目。
-
-[查看 GitHub 仓库](https://github.com/fakeswifter/OneDiary)

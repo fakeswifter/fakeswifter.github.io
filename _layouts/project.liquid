@@ -1,0 +1,17 @@
+---
+layout: personal
+---
+<article class="blog-post project-post">
+  <header class="blog-post-head">
+    <p class="eyebrow">SELECTED WORK <span aria-hidden="true">/</span> SOFTWARE</p>
+    <h1>{{ page.title | escape }}</h1>
+    {% if page.description %}<p class="blog-deck">{{ page.description | escape }}</p>{% endif %}
+  </header>
+  {% if page.website_url or page.repository_url %}
+  <nav class="project-links" aria-label="项目链接">
+    {% if page.website_url %}<a href="{{ page.website_url | escape }}" target="_blank" rel="noopener noreferrer">打开项目 <span aria-hidden="true">↗</span></a>{% endif %}
+    {% if page.repository_url %}<a href="{{ page.repository_url | escape }}" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>{% endif %}
+  </nav>
+  {% endif %}
+  <div class="blog-content">{{ content }}</div>
+</article>

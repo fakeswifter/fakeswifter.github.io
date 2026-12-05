@@ -2,23 +2,33 @@
 layout: personal
 title: Research
 permalink: /research/
-description: fakeswifter 的硕士研究工作与感兴趣方向。
+description: fakeswifter 的硕士研究工作与关注方向。
 nav: true
 nav_order: 2
 ---
-<div class="research-index">
-  <header class="research-head">
-    <h1 aria-label="Research"><span class="typewriter" data-typewriter aria-hidden="true">Research</span></h1>
-    <p>目前处于硕士研究阶段。研究课题、阶段性工作与公开材料会在适合公开时更新。</p>
+<article class="content-page research-page">
+  <header class="page-heading">
+    <p class="eyebrow">BJTU <span aria-hidden="true">/</span> COMPUTER SCIENCE</p>
+    <h1>Research</h1>
+    <p>硕士阶段的研究工作与方向。确定可公开的内容后，我会在这里补充问题、方法和阶段结果。</p>
   </header>
+
   <div class="research-list">
     <section>
-      <h2>Current work</h2>
-      <p>具体研究工作确认后更新。</p>
+      <p class="section-label">CURRENT WORK</p>
+      <div>
+        <h2>硕士研究</h2>
+        <p>研究工作进行中，具体课题与阶段性内容待确认后更新。</p>
+      </div>
+      <span class="status-label">IN PROGRESS</span>
     </section>
     <section>
-      <h2>Interests</h2>
-      <p>具体方向正在确认中。这里只保留确定后会长期投入的研究方向。</p>
+      <p class="section-label">INTERESTS</p>
+      <div>
+        <h2>关注方向</h2>
+        <p>方向仍在收敛中；确认后会列出具体主题与相关阅读。</p>
+      </div>
+      <span class="status-label">TO BE UPDATED</span>
     </section>
   </div>
-</div>
+</article>
