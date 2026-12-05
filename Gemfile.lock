@@ -347,49 +347,9 @@ PLATFORMS
   x86_64-linux-musl
 
 DEPENDENCIES
-  al_analytics (= 1.0.2)
-  al_charts (= 1.0.1)
-  al_citations (= 1.0.1)
-  al_comments (= 1.0.0)
-  al_cookie (= 1.0.1)
-  al_email_protect (= 1.0.1)
-  al_ext_posts (= 1.0.3)
-  al_folio_bootstrap_compat (= 1.0.0)
-  al_folio_core (= 1.0.15)
-  al_folio_cv (= 1.0.2)
-  al_folio_distill (= 1.0.3)
-  al_folio_upgrade (= 1.0.3)
-  al_icons (= 1.0.0)
-  al_img_tools (= 1.0.3)
-  al_marimo (= 1.0.0)
-  al_math (= 1.0.2)
-  al_newsletter (= 1.0.0)
-  al_rtl (= 1.0.0)
-  al_search (= 1.0.3)
-  classifier-reborn
-  css_parser
   jekyll
-  jekyll-3rd-party-libraries
-  jekyll-archives-v2
-  jekyll-cache-bust
-  jekyll-email-protect
   jekyll-feed
-  jekyll-get-json
-  jekyll-imagemagick
-  jekyll-jupyter-notebook
-  jekyll-link-attributes
-  jekyll-minifier
-  jekyll-paginate-v2
-  jekyll-regex-replace
-  jekyll-scholar
   jekyll-sitemap
-  jekyll-socials
-  jekyll-tabs
-  jekyll-toc
-  jekyll-twitter-plugin
-  jemoji
-  observer
-  ostruct
 
 CHECKSUMS
   activesupport (7.2.3.2) sha256=ddc90d11dd88086d78ace03407fe3c2a3f5c8853c3c3046313db5ed823ef3312
