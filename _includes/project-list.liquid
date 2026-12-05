@@ -1,0 +1,10 @@
+{% assign all_projects = site.projects | sort: "importance" %}
+{% assign project_limit = include.limit | default: 100 %}
+<div class="project-list">
+  {% for project in all_projects limit: project_limit %}
+  <a class="project-row" href="{{ project.url | relative_url }}">
+    <div><h3>{{ project.title | escape }}</h3><p>{{ project.description | escape }}</p></div>
+    <span aria-hidden="true">→</span>
+  </a>
+  {% endfor %}
+</div>

@@ -1,17 +1,16 @@
 ---
 layout: personal
-title: Archive
+title: Weekly Picks
 permalink: /picks/
-description: 每周书影音推荐归档。
+description: 每周书、电影与音乐的选择。
+nav: true
+nav_order: 4
 ---
-<section class="picks-archive">
-  <div class="picks-current-meta">
-    <span>WEEKLY PICKS</span>
-    <span>ARCHIVE</span>
-  </div>
-  <header class="picks-archive-head">
-    <h1 aria-label="Archive"><span class="typewriter" data-typewriter aria-hidden="true">Archive</span></h1>
-    <p>按周整理的书、电影与音乐。</p>
+<article class="content-page picks-archive">
+  <header class="page-heading">
+    <p class="eyebrow">CULTURE <span aria-hidden="true">/</span> WEEKLY</p>
+    <h1>Weekly Picks</h1>
+    <p>每周书、电影与音乐的选择。</p>
   </header>
   {% assign issues = site.weekly_picks | sort: "date" | reverse %}
   {% if issues.size > 0 %}
@@ -28,6 +27,6 @@ description: 每周书影音推荐归档。
       {% endfor %}
     </ol>
   {% else %}
-    <p class="picks-empty-copy">推荐更新后会收录在这里。</p>
+    <p class="empty-state">新一期推荐整理后会出现在这里。</p>
   {% endif %}
-</section>
+</article>

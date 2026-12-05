@@ -7,7 +7,8 @@ guess: true
 ---
 <div class="guess-index">
   <header class="guess-head">
-    <h1 aria-label="Guess"><span class="typewriter" data-typewriter aria-hidden="true">Guess</span></h1>
+    <p class="eyebrow">CROSSWORD <span aria-hidden="true">/</span> PERSONAL</p>
+    <h1>Guess</h1>
     <p>横着填，竖着填，名字藏在答案里。</p>
   </header>
 

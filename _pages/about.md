@@ -1,78 +1,73 @@
 ---
 layout: personal
-title: Weekly Picks
+title: fakeswifter
 permalink: /
-description: fakeswifter 的每周书影音分享与个人主页。
+description: fakeswifter 的个人主页、研究工作、项目与技术笔记。
 ---
 {% assign current_issue = site.weekly_picks | sort: "date" | reverse | first %}
-<section id="window" class="window-stage" role="region" tabindex="0" aria-labelledby="weekly-picks-title" aria-description="可滚动浏览本周推荐；点击空白处进入个人主页；也可按回车或空格进入">
-  <div class="window-content"><div class="pick-center">
-    <h1 id="weekly-picks-title">Weekly Picks</h1>
-    {% if current_issue and current_issue.intro %}
-    <div class="weekly-picks-intro">
-      <p class="weekly-picks-copy">{{ current_issue.intro | escape }}</p>
-      <span class="weekly-picks-scroll" aria-hidden="true">↓</span>
+<section class="profile-hero" aria-labelledby="profile-title">
+  <div class="profile-copy">
+    <p class="eyebrow">COMPUTER SCIENCE <span aria-hidden="true">/</span> BJTU</p>
+    <h1 id="profile-title">fakeswifter</h1>
+    <p class="profile-bio">北京交通大学 2026 级硕士研究生，本科毕业于深圳技术大学。</p>
+    <p class="profile-award">Apple Swift Student Challenge 2024 Winner.</p>
+    <div class="profile-links">
+      <a href="{{ '/research/' | relative_url }}">Research <span aria-hidden="true">→</span></a>
+      <a href="{{ '/projects/' | relative_url }}">Projects <span aria-hidden="true">→</span></a>
+      <a href="https://github.com/fakeswifter" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
     </div>
-    {% endif %}
-    <div class="picks-list window-pick-list">
-      {% if current_issue and current_issue.picks %}
-        {% for item in current_issue.picks %}
-          {% assign item_cover = item.cover %}
-          {% unless item.cover contains '://' %}{% assign item_cover = item.cover | relative_url %}{% endunless %}
-          {% if item.url %}<a class="picks-row" href="{{ item.url | escape }}" target="_blank" rel="noopener noreferrer">{% else %}<article class="picks-row">{% endif %}
-            <p class="picks-category">{{ item.category | default: "Pick" | escape }}</p>
-            {% if item.cover %}<img class="picks-cover" src="{{ item_cover | escape }}" alt="{{ item.title | escape }} 配图" width="104" height="104" decoding="async"{% if item.fallback %} onerror="this.onerror=null;this.src='{{ item.fallback | relative_url | escape }}'"{% endif %}>{% else %}<span class="picks-cover-empty" aria-hidden="true"></span>{% endif %}
-            <h2 class="picks-name">{{ item.title | escape }}</h2><p class="picks-creator">{{ item.creator | default: "" | escape }}</p><span class="picks-open" aria-hidden="true">↗</span>
-          {% if item.url %}</a>{% else %}</article>{% endif %}
-        {% endfor %}
-      {% else %}
-        {% assign pick_categories = "book,film,music" | split: "," %}
-        {% if current_issue %}{% for category in pick_categories %}
-          {% assign item = current_issue[category] %}
-          {% if item and item.title %}
-            {% case category %}
-              {% when "book" %}{% assign category_label = "Book" %}
-              {% when "film" %}{% assign category_label = "Film" %}
-              {% when "music" %}{% assign category_label = "Music" %}
-            {% endcase %}
-            {% assign item_cover = item.cover %}
-            {% unless item.cover contains '://' %}{% assign item_cover = item.cover | relative_url %}{% endunless %}
-            {% if item.url %}<a class="picks-row" href="{{ item.url | escape }}" target="_blank" rel="noopener noreferrer">{% else %}<article class="picks-row">{% endif %}
-              <p class="picks-category">{{ category_label }}</p>
-              {% if item.cover %}<img class="picks-cover" src="{{ item_cover | escape }}" alt="{{ item.title | escape }} 配图" width="104" height="104" decoding="async"{% if item.fallback %} onerror="this.onerror=null;this.src='{{ item.fallback | relative_url | escape }}'"{% endif %}>{% else %}<span class="picks-cover-empty" aria-hidden="true"></span>{% endif %}
-              <h2 class="picks-name">{{ item.title | escape }}</h2><p class="picks-creator">{{ item.creator | default: "" | escape }}</p><span class="picks-open" aria-hidden="true">↗</span>
-            {% if item.url %}</a>{% else %}</article>{% endif %}
-          {% endif %}
-        {% endfor %}{% endif %}
-      {% endif %}
-    </div>
-  </div></div>
+  </div>
+  <figure class="profile-portrait">
+    <img src="{{ '/assets/img/avatar.jpg' | relative_url }}" alt="fakeswifter" width="616" height="827">
+  </figure>
 </section>
-<div id="homepage" class="home-page" aria-hidden="true" inert>
 
-  <section class="hero" aria-labelledby="hero-title">
-    <div class="hero-copy">
-      <h2 id="hero-title" tabindex="-1" aria-label="我是 fakeswifter."><span class="typewriter" data-typewriter aria-hidden="true">我是 fakeswifter.</span></h2>
-      <p class="hero-lead">BJTU 2026 / SZTU 2022. Apple Swift Student Challenge 2024 Winner.</p>
-      <div class="hero-links">
-        <a href="{{ '/guess/' | relative_url }}">Guess <span aria-hidden="true">→</span></a>
-        <a href="{{ '/research/' | relative_url }}">Research</a>
-        <a href="https://github.com/fakeswifter">GitHub <span aria-hidden="true">↗</span></a>
-      </div>
-    </div>
-    <figure class="portrait-wrap">
-      <img class="portrait" src="{{ '/assets/img/avatar.jpg' | relative_url }}" alt="fakeswifter 的头像" width="616" height="827">
-    </figure>
-  </section>
+<section class="home-section" id="research" aria-labelledby="home-research-title">
+  <div class="section-rail">
+    <h2 id="home-research-title">Research</h2>
+    <span>IN PROGRESS</span>
+  </div>
+  <div class="section-content">
+    <p>硕士阶段的研究工作与关注方向正在推进，确定后会在这里更新。</p>
+    <a class="text-link" href="{{ '/research/' | relative_url }}">研究页面 <span aria-hidden="true">→</span></a>
+  </div>
+</section>
 
-  <section class="blog-section" aria-labelledby="blog-heading">
-    <div class="section-head">
-      <h2 id="blog-heading">Blog</h2>
-      <a class="view-all" href="{{ '/blog/' | relative_url }}">全部文章 <span aria-hidden="true">→</span></a>
-    </div>
-    <p class="blog-intro">研究、代码与工具的记录。</p>
+<section class="home-section" id="projects" aria-labelledby="home-projects-title">
+  <div class="section-rail">
+    <h2 id="home-projects-title">Projects</h2>
+    <span>SELECTED WORK</span>
+  </div>
+  <div class="section-content">
+    {% include project-list.liquid limit=3 %}
+    <a class="text-link section-end-link" href="{{ '/projects/' | relative_url }}">全部项目 <span aria-hidden="true">→</span></a>
+  </div>
+</section>
+
+<section class="home-section" id="writing" aria-labelledby="home-writing-title">
+  <div class="section-rail">
+    <h2 id="home-writing-title">Blog</h2>
+    <span>NOTES</span>
+  </div>
+  <div class="section-content">
+    <p class="section-description">研究、代码与工具的记录。</p>
     {% include post-list.liquid limit=3 %}
-  </section>
-</div>
+    <a class="text-link section-end-link" href="{{ '/blog/' | relative_url }}">全部文章 <span aria-hidden="true">→</span></a>
+  </div>
+</section>
 
-<script defer src="{{ '/assets/js/water-window.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
+<section class="home-section home-picks" id="weekly-picks" aria-labelledby="home-picks-title">
+  <div class="section-rail">
+    <h2 id="home-picks-title">Weekly Picks</h2>
+    {% if current_issue %}<span>WEEK {{ current_issue.week }} · {{ current_issue.date | date: '%Y' }}</span>{% endif %}
+  </div>
+  <div class="section-content">
+    {% if current_issue %}
+      {% if current_issue.intro %}<p class="weekly-picks-intro">{{ current_issue.intro | escape }}</p>{% endif %}
+      {% include weekly-pick-list.liquid issue=current_issue %}
+      <a class="text-link section-end-link" href="{{ '/picks/' | relative_url }}">往期推荐 <span aria-hidden="true">→</span></a>
+    {% else %}
+      <p class="section-description">新一期推荐整理后会出现在这里。</p>
+    {% endif %}
+  </div>
+</section>
