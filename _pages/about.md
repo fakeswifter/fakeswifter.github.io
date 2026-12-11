@@ -2,15 +2,15 @@
 layout: personal
 title: fakeswifter
 permalink: /
-description: fakeswifter 的个人主页、研究工作、项目与技术笔记。
+description: fakeswifter(jhy)的个人主页、研究工作、项目与技术笔记。
 ---
 {% assign current_issue = site.weekly_picks | sort: "date" | reverse | first %}
 <section class="profile-hero" aria-labelledby="profile-title">
   <div class="profile-copy">
-    <p class="eyebrow">COMPUTER SCIENCE <span aria-hidden="true">/</span> BJTU</p>
+    <p class="eyebrow">ARTIFICIAL INTELLIGIENCE <span aria-hidden="true">/</span> MASTER</p>
     <h1 id="profile-title">fakeswifter</h1>
-    <p class="profile-bio">北京交通大学 2026 级硕士研究生，本科毕业于深圳技术大学。</p>
-    <p class="profile-award">Apple Swift Student Challenge 2024 Winner.</p>
+    <p class="profile-bio">2026 - now bjtu cs ai master ; 2022 - 2026 sztu bachelor's degree</p>
+    <p class="profile-award">Awards: Apple Swift Student Challenge 2024 Winner.</p>
     <div class="profile-links">
       <a href="{{ '/research/' | relative_url }}">Research <span aria-hidden="true">→</span></a>
       <a href="{{ '/projects/' | relative_url }}">Projects <span aria-hidden="true">→</span></a>
@@ -28,7 +28,7 @@ description: fakeswifter 的个人主页、研究工作、项目与技术笔记�
     <span>IN PROGRESS</span>
   </div>
   <div class="section-content">
-    <p>硕士阶段的研究工作与关注方向正在推进，确定后会在这里更新。</p>
+    <p>研究工作与关注方向正在推进，确定后会在这里更新。</p>
     <a class="text-link" href="{{ '/research/' | relative_url }}">研究页面 <span aria-hidden="true">→</span></a>
   </div>
 </section>
