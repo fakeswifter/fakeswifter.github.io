@@ -18,7 +18,7 @@ nav_order: 2
       <p class="section-label">CURRENT WORK</p>
       <div>
         <h2>硕士研究</h2>
-        <p>研究工作进行中，具体课题与阶段性内容待确认后更新。</p>
+        <p>self-supervised 3d Occ</p>
       </div>
       <span class="status-label">IN PROGRESS</span>
     </section>
@@ -26,7 +26,7 @@ nav_order: 2
       <p class="section-label">INTERESTS</p>
       <div>
         <h2>关注方向</h2>
-        <p>方向仍在收敛中；确认后会列出具体主题与相关阅读。</p>
+        <p>3D GS / 3D Visual Grounding / 3d scene graph / point cloud 3d object detection </p>
       </div>
       <span class="status-label">TO BE UPDATED</span>
     </section>
