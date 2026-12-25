@@ -25,7 +25,7 @@ nav_order: 2
     <section>
       <p class="section-label">INTERESTS</p>
       <div>
-        <h2>关注方向</h2>
+        <h2>关注方向</h2> 
         <p>3D GS / 3D Visual Grounding / 3d scene graph / point cloud 3d object detection </p>
       </div>
       <span class="status-label">TO BE UPDATED</span>
