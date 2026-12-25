@@ -28,7 +28,7 @@ nav_order: 2
         <h2>关注方向</h2> 
         <p>3D GS / 3D Visual Grounding / 3d scene graph / point cloud 3d object detection </p>
       </div>
-      <span class="status-label">TO BE UPDATED</span>
+      <span class="status-label"></span>
     </section>
   </div>
 </article>
